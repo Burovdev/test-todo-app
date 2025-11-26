@@ -1,0 +1,13 @@
+# env
+.env
+
+# node_modules
+node_modules
+
+# build
+dist
+
+# db
+db
+mysql-data
+src/core/prisma/generated
